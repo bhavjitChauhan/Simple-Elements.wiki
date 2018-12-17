@@ -83,9 +83,9 @@ Property | Definition
 `font` | The font to be used by the elements. It's recommended to not drastically change the size as it might mess up the elements' appearances.
 `strokeWeight` | The stroke weight used for various parts for elements. Note that fine lines will be half the stroke weight.
 `symbolWeight` | The stroke weight used for all symbols for the elements.
-`fill` | Object that hold the accent, outline, background and disabled colors as well as the gradient value. Note, the gradient value is boolean and only determines if elements will have a gradient or not.
-`shadow` | Object that hold the minimum, maximum and fill color values. The minimum and maximum values refer to the size of the shadow when neutral and hovered respectively. Note that the fill color is not displayed accurately because when the shadow is drawn, it will be much darker as it is applied multiple times to achieve the blur effect.
-`gradient` | Object that hold the start and stop color as well as the size value. The start and stop color values represent what color the gradient will start, from the top to the bottom. The size value determines how far down the gradient goes.
+`fill` | Object that holds the accent, outline, background and disabled colors as well as the gradient value. Note, the gradient value is boolean and only determines if elements will have a gradient or not.
+`shadow` | Object that holds the `minimum`, `maximum` and `fill` color values. The minimum and maximum values refer to the size of the shadow when neutral and hovered respectively. Note that the fill color is not displayed accurately because when the shadow is drawn, it will be much darker as it is applied multiple times to achieve the blur effect.
+`gradient` | Object that holds the `start` and `stop` color as well as the size value. The `start` and `stop` color values represent what color the gradient will start, from the top to the bottom. The `size` value determines how far down the gradient goes.
 
 The rest of the `config` object's sections are separate for every element. This was done to not end up with unneeded values if certain elements are not utilized in a program.
 
@@ -98,54 +98,6 @@ config.element = {
 ```
 
 # Special Functions
-Some stand-alone are needed to further increase the functionality of vanilla JavaScript functions. The `toTitleCase` prototype function for the `String` object converts text to title case, it's used everywhere text is displayed in elements except the text box input area. The `except` prototype function for the `Array` object return the array except a certain value. The `inherit` function is used to add the `Element` methods to elements; it inherits the `Element` class for the element class.
+Some stand-alone are needed to further increase the functionality of vanilla JavaScript functions. The `toTitleCase` prototype function for the `String` object converts text to title case, it's used everywhere text is displayed in elements except the text box input area. The `except` prototype function for the `Array` object return the array except for a certain value. The `inherit` function is used to add the `Element` methods to elements; it inherits the `Element` class for the element class.
 
 Special functions also include the `Symbols` object which stores all the different symbol functions that will be used in some elements such as the check mark and arrow symbols. The base `Element` class is the parent class for every element and provides most of the basic functionality.
-
-# Elements
-Elements are all object oriented and a new instance must be created for any element class to be used.
-```javascript
-var button1 = new Button();
-```
-
-## Parameters
-Parameters are passed into the elements in a single object.
-```javascript
-var button1 = new Button({
-    x: 100,
-    y: 150
-});
-```
-Parameters not passed to into the element will fall back to the `config` object or a hard-coded value.
-
-Every element inherits generic parameters from the `Element` class. Although some parameters can't be changed for certain elements most of these parameters are the same in every element and do the same thing, unless otherwise stated.
-
-Parameter | Definition
---- | ---
-`x` | The `x` position of the element.
-`y` | The `y` position of the element.
-`w` | The width of the element.
-`h` | The width of the element.
-`label` | The label for the element, usually shown above or inside the element.
-`action` | A function that will be called if the element is pressed.
-`r` | The border radius of a rectangle if the element's shape is a rectangle, if the shape of the element is an ellipse, this parameter will be the radius of the ellipse.
-`fill` | The color of the element.
-`disabled` | Boolean value that will determine if the element is disabled or not. Cannot be changed after element creation, the `disable` and `enable` methods need to be used for that.
-
-## Methods
-Every element inherits some essential methods from the `Element` class.
-
-Method | Definition
---- | ---
-`init` | Initiates the element, if any values like the x or w positions were changed the changes will be updated.
-`disable` | Disables the element if previously enabled.
-`enable` | Enables the element if previously disabled.
-
-## Drawing Elements
-Elements will not appear on the screen until their draw method is called. It is recommended to store elements in an array and iterate over the array to draw the elements if there are several elements to be displayed as shown below.
-```javascript
-var elements = [button1, button2, slider1, textbox1];
-elements.forEach(function (element) {
-    element.draw();
-});
-```
