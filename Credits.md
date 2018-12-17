@@ -1,4 +1,3 @@
-## Credits
 [KWC](https://www.khanacademy.org/profile/MKaelin368/)
 - Provided the `inherit` function
 - Suggested a better way of defining methods
