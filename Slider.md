@@ -23,7 +23,7 @@ Parameter | Definition
 `increment` | The amount the value will increase by when using the arrow keys.
 `precise` | Boolean value referring to if a decimal place is shown or not, will default to `false` unless the slider's range is less than 10.
 
-## Keyboard Shortcuts
+## Interaction
 Besides the obvious way to change the slider's value by dragging the thumb, the user can also use various keyboard controls to change the value while the slider is in focus.
 
 Key |	Action
