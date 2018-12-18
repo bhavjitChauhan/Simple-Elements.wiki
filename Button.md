@@ -1,4 +1,7 @@
-A simple button element that executes a function when clicked. Below is the button's default config.
+A simple button element that executes a function when clicked. 
+
+## Config
+Below is the button's default config.
 ```javascript
 config.button = {
     w: 75,
@@ -6,7 +9,9 @@ config.button = {
     r: 5
 };
 ```
-The `Button` class doesn't have any unique parameters or methods.
+
+## Parameters
+The button element doesn't have any unique parameters or methods.
 
 ## Examples
 A very basic example of a button.
