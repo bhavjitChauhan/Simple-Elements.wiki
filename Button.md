@@ -8,6 +8,7 @@ config.button = {
 ```
 The `Button` class doesn't have any unique parameters or methods.
 
+## Examples
 A very basic example of a button.
 ```javascript
 var button = new Button({
