@@ -14,7 +14,7 @@ The symbol button element has some parameters that are new or do something diffe
 
 Parameter | Definition
 --- | ---
-`symbol` | The symbol that will be displayed in the button, can also be a string although it's recommended that only abbreviations be used. Will default to `?` if not set.
+`symbol` | The symbol that will be displayed in the button, utilizes the `symbols` object. Can also be a string although it's recommended that only abbreviations be used. Will default to `?` if not set.
 `label` | The text that will be shown as a tooltip when the mouse is over the button.
 
 ## Examples
