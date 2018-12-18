@@ -97,7 +97,7 @@ config.element = {
 };
 ```
 
-# Special Functions
+## Special Functions
 Some stand-alone are needed to further increase the functionality of vanilla JavaScript functions. The `toTitleCase` prototype function for the `String` object converts text to title case, it's used everywhere text is displayed in elements except the text box input area. The `except` prototype function for the `Array` object return the array except for a certain value. The `inherit` function is used to add the `Element` methods to elements; it inherits the `Element` class for the element class.
 
 Special functions also include the `Symbols` object which stores all the different symbol functions that will be used in some elements such as the check mark and arrow symbols. The base `Element` class is the parent class for every element and provides most of the basic functionality.
