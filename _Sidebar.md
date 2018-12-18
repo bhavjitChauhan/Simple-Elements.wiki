@@ -5,3 +5,4 @@
   - [Button](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Button)
   - [Symbol Button](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Symbol-Button)
   - [Slider](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Slider)
+  - [Textbox](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Textbox)
