@@ -25,6 +25,7 @@ Parameter | Definition
 `action` | A function that will be called if the element is pressed.
 `r` | The border radius of a rectangle if the element's shape is a rectangle, if the shape of the element is an ellipse, this parameter will be the radius of the ellipse.
 `fill` | The color of the element.
+`toggled` | Boolean value referring to if the element will be toggled on or off. Won't necessarily result in a visual change in most elements.
 `disabled` | Boolean value that will determine if the element is disabled or not. Cannot be changed after element creation, the `disable` and `enable` methods need to be used for that.
 
 ## Methods
