@@ -57,7 +57,7 @@ var slider = new Button({
 > Note that `this.value` isn't rounded in case precise values are needed, if you don't want unessecary decimal places you'll need to round the value manually.
 
 Since not all values are whole numbers, the slider will display decimals if it's range is less than 10 or if the `precise` parameter is set to `true`.
-```javascipt
+```javascript
 var slider = new Button({
     label: "Slider",
     x: 100,
@@ -66,9 +66,9 @@ var slider = new Button({
     max: 5
 });
 ```
-> Note that when using the arrow keys, the value will increment or decrement by 0.1.
+> Note that when using the arrow keys, the value will increment or decrement by 0.1 when `precise` is set to `true`.
 
-> Note that the value will always be set to 0 unless the `value` parameter is set.
+> Note that the value will always be set to `0` unless the `value` parameter is set.
 
 For larger ranges, you can also increase the increment value.
 ```javascript
