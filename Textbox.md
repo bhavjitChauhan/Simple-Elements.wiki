@@ -3,7 +3,7 @@
 A simple textbox element that executes a function.
 
 ## Config
-Below is the button's default config.
+Below is the textbox's default config.
 ```javascript
 config.textbox = {
     w: 200,
