@@ -1,8 +1,0 @@
-- [Home](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Home)
-- [Credits](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Credits)
-- [Setting Up](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Setting-Up)
-- [Elements](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Elements)
-  - [Button](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Button)
-  - [Symbol Button](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Symbol-Button)
-  - [Slider](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Slider)
-  - [Textbox](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Textbox)
