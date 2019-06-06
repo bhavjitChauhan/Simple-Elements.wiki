@@ -1,5 +1,3 @@
-# Element Base Class
-
 Every element is built with the `Element` class. The `Element` class essentially does all the heavy lifting (event handling, default parameter values) making it relatively easy to create a custom element type using the library.
 
 - [Parameters](#parameters)
