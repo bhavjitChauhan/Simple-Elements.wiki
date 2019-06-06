@@ -1,6 +1,12 @@
-
 # Element Base Class
+
 Every element is built with the `Element` class. The `Element` class essentially does all the heavy lifting (event handling, default parameter values) making it relatively easy to create a custom element type using the library.
+
+- [Parameters](#parameters)
+  - [Subordinate system](#subordinate-system)
+  - [Passing in parameters](#passing-in-parameters)
+  - [Default parameters](#default-parameters)
+- [Methods](#methods)
 
 ## Parameters
 Since every element type inherits the `Element` class's properties and methods, they are present in every element unless altered when creating a custom element type. These are the base element parameters:
