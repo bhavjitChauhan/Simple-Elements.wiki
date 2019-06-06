@@ -1,4 +1,3 @@
-### Defaults object
 Most parameters have default values stored in the element's `default` object if present or global `DEFAULTS` object.
 
 Some values in the `DEFAULTS` object cannot be customized when creating new elements types or elements.
