@@ -43,7 +43,7 @@ let b = new PushButton({
 
 
 ### Default parameters
-Most parameters have default values stored in the element's `default` object if present or global `DEFAULTS` object.
+Most parameters have default values stored in the element's `default` object if present or the [global `DEFAULTS` object](https://github.com/bhavjitChauhan/Simple-Elements/wiki/Defaults-Object).
 
 ## Methods
 Elements also inherit the following methods from the `Element` class:
